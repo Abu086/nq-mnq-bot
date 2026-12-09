@@ -19276,3 +19276,89 @@
 [2026-12-08 14:57:20 IST]   ────────────────────────────────────────────────────────────────────────
 [2026-12-08 14:57:20 IST]   TOTAL                                                        ₹ 12,807.59
 [2026-12-08 14:57:20 IST] =================================================================
+[2026-12-09 00:32:05 IST] =================================================================
+[2026-12-09 00:32:05 IST]   NIFTY/BANKNIFTY — 4 STRATEGY COMPARISON BOT
+[2026-12-09 00:32:05 IST] =================================================================
+[2026-12-09 00:32:06 IST] 
+───────────────────────────────────────────────────────
+[2026-12-09 00:32:06 IST]   NIFTY
+[2026-12-09 00:32:06 IST] ───────────────────────────────────────────────────────
+[2026-12-09 00:32:06 IST]   Current    : 25,921.20
+[2026-12-09 00:32:06 IST]   Prev Close : 25,698.90
+[2026-12-09 00:32:06 IST]   Trend      : BULLISH  (Price↑(25921.2>25698.9) & EMA9↑(25722.85>25186.78))
+[2026-12-09 00:32:06 IST]   Expiry     : 2026-12-10  DTE: 1
+[2026-12-09 00:32:06 IST] 
+  [Bull Call Spread]
+[2026-12-09 00:32:06 IST] Angel One client init/login failed: 'ANGEL_API_KEY'
+[2026-12-09 00:32:06 IST]   ⚠️  Using SIMULATED premium (Angel One data unavailable)
+[2026-12-09 00:32:06 IST]   Outcome: PROFIT  Net: ₹14,323.26
+[2026-12-09 00:32:06 IST] 
+  [Bear Put Spread]
+[2026-12-09 00:32:06 IST] Angel One client init/login failed: 'ANGEL_API_KEY'
+[2026-12-09 00:32:06 IST]   ⚠️  Using SIMULATED premium (Angel One data unavailable)
+[2026-12-09 00:32:06 IST]   Outcome: STOP LOSS  Net: ₹-14,290.97
+[2026-12-09 00:32:06 IST] 
+  [Both Spreads]
+[2026-12-09 00:32:06 IST] Angel One client init/login failed: 'ANGEL_API_KEY'
+[2026-12-09 00:32:06 IST]   ⚠️  Using SIMULATED premium (Angel One data unavailable)
+[2026-12-09 00:32:06 IST]   Bull Call Spread       Outcome: FLAT  Net: ₹-2,011.21
+[2026-12-09 00:32:06 IST] Angel One client init/login failed: 'ANGEL_API_KEY'
+[2026-12-09 00:32:06 IST]   ⚠️  Using SIMULATED premium (Angel One data unavailable)
+[2026-12-09 00:32:06 IST]   Bear Put Spread        Outcome: STOP LOSS  Net: ₹-14,582.32
+[2026-12-09 00:32:06 IST] 
+  [Smart Trend]
+[2026-12-09 00:32:06 IST] Angel One client init/login failed: 'ANGEL_API_KEY'
+[2026-12-09 00:32:06 IST]   ⚠️  Using SIMULATED premium (Angel One data unavailable)
+[2026-12-09 00:32:06 IST]   Bull Call Spread       Outcome: PROFIT  Net: ₹14,266.08
+[2026-12-09 00:32:06 IST] 
+───────────────────────────────────────────────────────
+[2026-12-09 00:32:06 IST]   BANKNIFTY
+[2026-12-09 00:32:06 IST] ───────────────────────────────────────────────────────
+[2026-12-09 00:32:07 IST]   Current    : 64,265.60
+[2026-12-09 00:32:07 IST]   Prev Close : 64,118.75
+[2026-12-09 00:32:07 IST]   Trend      : BULLISH  (Price↑(64265.6>64118.75) & EMA9↑(63654.66>61604.82))
+[2026-12-09 00:32:07 IST]   Expiry     : 2026-12-31  DTE: 22
+[2026-12-09 00:32:07 IST] 
+  [Bull Call Spread]
+[2026-12-09 00:32:07 IST] Angel One client init/login failed: 'ANGEL_API_KEY'
+[2026-12-09 00:32:07 IST]   ⚠️  Using SIMULATED premium (Angel One data unavailable)
+[2026-12-09 00:32:07 IST]   Outcome: FLAT  Net: ₹-597.29
+[2026-12-09 00:32:07 IST] 
+  [Bear Put Spread]
+[2026-12-09 00:32:07 IST] Angel One client init/login failed: 'ANGEL_API_KEY'
+[2026-12-09 00:32:07 IST]   ⚠️  Using SIMULATED premium (Angel One data unavailable)
+[2026-12-09 00:32:07 IST]   Outcome: PROFIT  Net: ₹14,291.27
+[2026-12-09 00:32:07 IST] 
+  [Both Spreads]
+[2026-12-09 00:32:07 IST] Angel One client init/login failed: 'ANGEL_API_KEY'
+[2026-12-09 00:32:07 IST]   ⚠️  Using SIMULATED premium (Angel One data unavailable)
+[2026-12-09 00:32:07 IST]   Bull Call Spread       Outcome: PROFIT  Net: ₹14,604.31
+[2026-12-09 00:32:07 IST] Angel One client init/login failed: 'ANGEL_API_KEY'
+[2026-12-09 00:32:07 IST]   ⚠️  Using SIMULATED premium (Angel One data unavailable)
+[2026-12-09 00:32:07 IST]   Bear Put Spread        Outcome: PROFIT  Net: ₹14,617.80
+[2026-12-09 00:32:07 IST] 
+  [Smart Trend]
+[2026-12-09 00:32:07 IST] Angel One client init/login failed: 'ANGEL_API_KEY'
+[2026-12-09 00:32:07 IST]   ⚠️  Using SIMULATED premium (Angel One data unavailable)
+[2026-12-09 00:32:07 IST]   Bull Call Spread       Outcome: PROFIT  Net: ₹14,657.08
+[2026-12-09 00:32:08 IST] 
+✅ Journal saved → trading_journal.xlsx
+[2026-12-09 00:32:08 IST] 
+=================================================================
+[2026-12-09 00:32:08 IST]   SUMMARY — ALL STRATEGIES
+[2026-12-09 00:32:08 IST] =================================================================
+[2026-12-09 00:32:08 IST]   Sheet                     Spread                 Outcome           Net P&L
+[2026-12-09 00:32:08 IST]   ────────────────────────────────────────────────────────────────────────
+[2026-12-09 00:32:08 IST]   NIFTY_BullCall            Bull Call Spread       PROFIT       ₹ 14,323.26
+[2026-12-09 00:32:08 IST]   NIFTY_BearPut             Bear Put Spread        STOP LOSS    ₹-14,290.97
+[2026-12-09 00:32:08 IST]   NIFTY_Both                Bull Call Spread       FLAT         ₹ -2,011.21
+[2026-12-09 00:32:08 IST]   NIFTY_Both                Bear Put Spread        STOP LOSS    ₹-14,582.32
+[2026-12-09 00:32:08 IST]   NIFTY_Smart               Bull Call Spread       PROFIT       ₹ 14,266.08
+[2026-12-09 00:32:08 IST]   BANKNIFTY_BullCall        Bull Call Spread       FLAT         ₹   -597.29
+[2026-12-09 00:32:08 IST]   BANKNIFTY_BearPut         Bear Put Spread        PROFIT       ₹ 14,291.27
+[2026-12-09 00:32:08 IST]   BANKNIFTY_Both            Bull Call Spread       PROFIT       ₹ 14,604.31
+[2026-12-09 00:32:08 IST]   BANKNIFTY_Both            Bear Put Spread        PROFIT       ₹ 14,617.80
+[2026-12-09 00:32:08 IST]   BANKNIFTY_Smart           Bull Call Spread       PROFIT       ₹ 14,657.08
+[2026-12-09 00:32:08 IST]   ────────────────────────────────────────────────────────────────────────
+[2026-12-09 00:32:08 IST]   TOTAL                                                        ₹ 55,278.01
+[2026-12-09 00:32:08 IST] =================================================================
